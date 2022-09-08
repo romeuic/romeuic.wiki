@@ -1,0 +1,1 @@
+- [How to reverse mouse and touchpad scrolling direction on Windows 10](https://www.windowscentral.com/how-reverse-scrolling-direction-windows-10)
