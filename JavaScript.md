@@ -12,7 +12,8 @@
 
 <br>
 
-## Funcionalidades recentes
+## Funcionalidades
+Particularmente interessantes na minha opinião ^_^
 
 ### Operador de coalescência nula
 
