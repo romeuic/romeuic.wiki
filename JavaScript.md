@@ -105,10 +105,11 @@ cubo.calcVolume();    // TypeError: cubo.calcVolume is not a function
 Caso alguma de suas entradas não estejam definidas o acesso através de encadeamento resultará em erros.   
 Acessando valores com [Optional chaining (?.)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
 ```javascript
-cubo?.dimensoes?.[0];    // 16
-cubo?.coordenadas?.x;    // 3
-cubo?.calculaVolume?.(); // 1280
+cubo.dimensoes?.[0];    // 16
+cubo.coordenadas?.x;    // 3
+cubo.calculaVolume?.(); // 1280
 
+// na possibilidade de `cubo` não ser um objeto
 cubo?.dimensions?.[0];   // undefined
 cubo?.coords?.x;         // undefined
 cubo?.calcVolume?.();    // undefined
@@ -117,6 +118,11 @@ Ao infinito e além
 ```javascript
 cubo.itens?.[4]?.calcula?.()?.total?.volume; // etc
 ```
+Normalmente utilizado em par com Nullish coalescing operator (??)
+```javascript
+const x = cubo?.coordenadas?.x ?? 0;
+```
+
 <br>
 
 ### Rest/Spread
