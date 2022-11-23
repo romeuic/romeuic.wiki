@@ -15,6 +15,8 @@
 ## Funcionalidades
 Particularmente interessantes na minha opinião ^_^
 
+<br>
+
 ### Ponto e vírgula é "opcional"
 [Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)
 
