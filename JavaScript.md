@@ -138,9 +138,35 @@ function verificaParOuImpar(numero) {
 ```
 Com [Conditional (ternary) operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
 ```javascript
-function ehPar() {
+function verificaParOuImpar() {
   return numero % 2 ? 'impar' : 'par';
 }
+```
+
+<br>
+
+### Funções de seta
+Implementação anterior com [Arrow function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)
+```javascript
+(numero) => {
+  return numero % 2 ? 'impar' : 'par';
+}
+```
+Anônima por natureza, precisa de uma variável para ser reutilizada
+```javascript
+const verificaParOuImpar = (numero) => {
+  return numero % 2 ? 'impar' : 'par';
+}
+```
+Caso tenha apenas um parâmetro, podemos omitir os parêntesis
+```javascript
+const verificaParOuImpar = numero => {
+  return numero % 2 ? 'impar' : 'par';
+}
+```
+Caso tenha apenas uma operação (inclusive encadeada) e o resultado dela é retornado, podemos omitir as chaves e o `return`
+```javascript
+const verificaParOuImpar = numero => numero % 2 ? 'impar' : 'par';
 ```
 
 <br>
