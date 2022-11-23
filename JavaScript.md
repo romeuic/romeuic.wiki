@@ -125,15 +125,31 @@ const x = cubo?.coordenadas?.x ?? 0;
 
 <br>
 
+### Operador ternário condicional
+Sem operador ternário condicional
+```javascript
+function verificaParOuImpar(numero) {
+  if (numero % 2) {
+    return 'impar';
+  } else {
+    return 'par';
+  }
+}
+```
+Com [Conditional (ternary) operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_Operator)
+```javascript
+function ehPar() {
+  return numero % 2 ? 'impar' : 'par';
+}
+```
+
+<br>
+
 ### Rest/Spread
 
 <br>
 
 ### Destruct
-
-<br>
-
-### Styling Console Log
 
 <br>
 
