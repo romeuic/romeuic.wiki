@@ -113,7 +113,10 @@ cubo?.dimensions?.[0];   // undefined
 cubo?.coords?.x;         // undefined
 cubo?.calcVolume?.();    // undefined
 ```
-
+Ao infinito e além
+```javascript
+cubo.itens?.[4]?.calcula?.()?.total?.volume; // etc
+```
 <br>
 
 ### Rest/Spread
