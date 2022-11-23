@@ -220,6 +220,7 @@ bla[bla.length - 1]; // 'E'
 <br>
 
 ### Carregamento Defer/Async
+[<script>: The Script element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script)  
 Caso o script dependa do HTML carregado, é comum vê-lo ao final do documento
 ```html
 <!DOCTYPE html>
@@ -252,33 +253,13 @@ Efeito semelhante pode ser obtido usando atributo `defer`
 ```
 Caso pretenda-se utilizar funcionalidades de módulo, precisamos definir o atributo `type="module"`
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Document</title>
   <!-- scripts do tipo module automaticamente sofrem defer -->
   <script src="app.js" type="module"></script>
-</head>
-<body>
-  <h1>Title</h1>
-</body>
-</html>
 ```
 Caso o script não tenha dependências e pode ser rodado a qualquer momento
 ```html
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <title>Document</title>
   <!-- scripts do tipo async são carregados e executados assim que disponíveis -->
   <script src="app.js" async></script>
-</head>
-<body>
-  <h1>Title</h1>
-</body>
-</html>
 ```
 
 <br>
