@@ -83,7 +83,36 @@ Caso as chaves do objeto tenham o mesmo nome da variável, pode-se omitir a repe
 
 <br>
 
-### Optional chaining
+### Encadeamento Opcional
+Acessamos valores dentro de variáveis compostas através de chaining
+```javascript
+const cubo = {
+  dimensoes: [16, 10, 8],
+  coordenadas: { x: 3, y: 4, z: 2 },
+  calculaVolume() {
+    return this.dimensoes.reduce((acc, val) => acc * val, 1)
+  }
+};
+
+cubo.dimensoes[0];    // 16
+cubo.coordenadas.x;   // 3
+cubo.calculaVolume(); // 1280
+
+cubo.dimensions[0];   // TypeError: cubo.dimensions is undefined
+cubo.coords.x;        // TypeError: cubo.coords is undefined
+cubo.calcVolume();    // TypeError: cubo.calcVolume is not a function
+```
+Caso alguma de suas entradas não estejam definidas o acesso através de encadeamento resultará em erros.   
+Acessando valores com [Optional chaining (?.)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Optional_chaining)
+```javascript
+cubo?.dimensoes?.[0];    // 16
+cubo?.coordenadas?.x;    // 3
+cubo?.calculaVolume?.(); // 1280
+
+cubo?.dimensions?.[0];   // undefined
+cubo?.coords?.x;         // undefined
+cubo?.calcVolume?.();    // undefined
+```
 
 <br>
 
