@@ -17,6 +17,11 @@ Particularmente interessantes na minha opinião ^_^
 
 ## Literais de modelo
 [Template literals (Template strings)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
+```javascript
+"string"; // aspas duplas 
+'string'; // aspas simples
+`string`; // crases (template literals)
+```
 
 <br>
 
