@@ -1,5 +1,6 @@
 - Disable unnecessary stuff
 - Install updates
+- Invert mouse-wheel
 - Install browsers
   - Firefox
   - Chrome
