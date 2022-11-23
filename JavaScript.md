@@ -172,19 +172,45 @@ const verificaParOuImpar = numero => numero % 2 ? 'impar' : 'par';
 
 <br>
 
-### Rest/Spread
+### Índice negativo com (.at)
+[Array.prototype.at()](https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Reference/Global_Objects/Array/at)
+```javascript
+const bla = ['A', 'B', 'C', 'D', 'E'];
+
+bla[0];   // 'A'
+bla[1];   // 'B'
+bla[-1];  // undefined
+bla[-2];  // undefined
+
+bla.at(0);   // 'A'
+bla.at(1);   // 'B'
+bla.at(-1);  // 'E'
+bla.at(-2);  // 'D'
+
+// pegando último elemento antes de at
+bla[bla.length - 1]; // 'E'
+```
+
+### Rest/Spread/Destruct
+- [Rest parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters)
+- [Spread syntax (...)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax)
+- [Destructuring assignment](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)
 
 <br>
 
-### Destruct
+### Modular
+[Módulos JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Modules)
 
 <br>
 
-### Módular
+### Promises e Funções Assíncronas
+- [Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)
+- [async function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function)
 
 <br>
 
 ### Classes
+[Classes JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes)
 - Permite criação de classes
 - Atributos e métodos públicos ou privados
 - Getters e Setters
@@ -195,4 +221,4 @@ const verificaParOuImpar = numero => numero % 2 ? 'impar' : 'par';
 
 ## References
 - https://www.interviewbit.com/blog/javascript-features
-
+- https://www.infoworld.com/article/3665748/8-new-javascript-features-to-start-using-today.html
