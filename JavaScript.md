@@ -59,7 +59,27 @@ O valor será `0.1` caso o parâmetro `taxes` não seja informado ou seja `undef
 
 <br>
 
-### Object Shorthand
+### Inicialização de Objeto
+Definindo entradas de objetos a partir de variáveis externas sem abreviação
+```javascript
+const nome = 'Romeu';
+
+const pessoa = {
+  nome: nome,
+  idade: 30
+};
+```
+Com abreviação
+```javascript
+const nome = 'Romeu';
+
+const pessoa = {
+  nome,
+  idade: 30
+};
+```
+Caso as chaves do objeto tenham o mesmo nome da variável, pode-se omitir a repetição e os dois pontos.
+[Object Initializer](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Object_initializer)
 
 <br>
 
