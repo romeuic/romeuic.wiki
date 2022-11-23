@@ -9,11 +9,10 @@
 - Tipagem dinâmica
 - Programação assíncrona
 - Protótipos e classes
+
 <br>
 
-
 ## Funcionalidades recentes
-
 
 ### Operador de coalescência nula
 
@@ -39,8 +38,8 @@ Utilizando [Nullish coalescing operator (??)](https://developer.mozilla.org/en-U
   taxes = taxes ?? 0.1;
 ```
 O valor será `0.1` caso `taxes` seja `null` ou `undefined`.
-<br>
 
+<br>
 
 ### Atribuição de coalescência nula
 Com [Nullish coalescing assignment (??=)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_assignment)
@@ -48,8 +47,8 @@ Com [Nullish coalescing assignment (??=)](https://developer.mozilla.org/en-US/do
   taxes ??= 0.1;
 ```
 O valor será `0.1` caso `taxes` seja `null` ou `undefined`.
-<br>
 
+<br>
 
 ### Parâmetro padrão
 Com [Default parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Default_parameters)
@@ -57,25 +56,28 @@ Com [Default parameters](https://developer.mozilla.org/en-US/docs/Web/JavaScript
 function addTax(price, taxes = 0.1, description) {
 ```
 O valor será `0.1` caso o parâmetro `taxes` não seja informado ou seja `undefined`.
-<br>
 
+<br>
 
 ### Object Shorthand
 
+<br>
 
 ### Optional chaining
 
+<br>
 
 ### Rest/Spread
 
+<br>
 
 ### Destruct
 
+<br>
 
 ### Styling Console Log
 
 <br>
-
 
 ## References
 - https://www.interviewbit.com/blog/javascript-features
