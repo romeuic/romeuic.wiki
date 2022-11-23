@@ -15,10 +15,12 @@
 ## Funcionalidades
 Particularmente interessantes na minha opinião ^_^
 
-## Ponto e vírgula é "opcional"
+### Ponto e vírgula é "opcional"
 [Grammar and types](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Grammar_and_types)
 
-## Literais de modelo
+<br>
+
+### Literais de modelo
 [Template literals (Template strings)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals)
 ```javascript
 "string"; // aspas duplas 
