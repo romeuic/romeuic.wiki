@@ -14,7 +14,7 @@
 
 ## Funcionalidades recentes
 
-### Operador de coalescência nula (??)
+### Operador de coalescência nula
 Sem [Nullish coalescing operator (??)](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator)
 ```javascript
 function addTax(price, taxes, description) {
@@ -32,7 +32,7 @@ addTax(100, 0.3, "An item");
 addTax(100, undefined, "Default tax");
 addTax(100, 0, "Zero tax");
 ```
-Correção
+Utilizando o operador ??
 ```javascript
   taxes = taxes ?? 0.1;
 ```
