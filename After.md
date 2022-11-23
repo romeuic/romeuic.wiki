@@ -1,0 +1,15 @@
+- Disable unnecessary stuff
+- Install updates
+- Install browsers
+  - Firefox
+  - Chrome
+- Install drivers
+  - Audio
+  - Video
+- Install programs
+  - 7-zip
+  - GIMP
+  - Inkscape
+  - G-hub
+  - GeForce XP
+  - 
