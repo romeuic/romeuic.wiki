@@ -180,6 +180,19 @@ const verificaParOuImpar = numero => numero % 2 ? 'impar' : 'par';
 
 <br>
 
+### Módular
+
+<br>
+
+### Classes
+- Permite criação de classes
+- Atributos e métodos públicos ou privados
+- Getters e Setters
+- Atributos e métodos estáticos ou não estáticos
+- Suporta subclasses, com herança e polimorfismo
+
+<br>
+
 ## References
 - https://www.interviewbit.com/blog/javascript-features
 
