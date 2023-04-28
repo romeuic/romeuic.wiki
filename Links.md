@@ -1,1 +1,2 @@
 - [How to reverse mouse and touchpad scrolling direction on Windows 10](https://www.windowscentral.com/how-reverse-scrolling-direction-windows-10)
+- [Upscale Images with nightmareai/real-esrgan](https://replicate.com/nightmareai/real-esrgan)
