@@ -15,3 +15,4 @@
   - G-hub
   - GeForce XP
   - MSI Afterburner
+  - Libre Office
