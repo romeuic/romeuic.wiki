@@ -9,8 +9,9 @@
   - Video
 - Install programs
   - 7-zip
+  - VLC
   - GIMP
   - Inkscape
   - G-hub
   - GeForce XP
-  - 
+  - MSI Afterburner
